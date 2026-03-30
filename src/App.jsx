@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Route, Routes } from 'react-router-dom'
 import NavBar from './components/NavBar.jsx'
 import CurrentWeatherPage from './pages/CurrentWeatherPage.jsx'
 import HistoricalTrendsPage from './pages/HistoricalTrendsPage.jsx'
@@ -6,7 +6,7 @@ import './App.css'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="appShell">
         <NavBar />
         <main className="appMain">
@@ -16,6 +16,6 @@ export default function App() {
           </Routes>
         </main>
       </div>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
